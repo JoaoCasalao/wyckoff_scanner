@@ -1,0 +1,1193 @@
+{
+  "A": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-24",
+    "days_to_earnings": 81,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-11-28",
+        "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/11/28/valueact-capital-sold-out-of-roblox-and-cbre-and-opened-a-182-million-agilent-stake/",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AGL": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 82,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Here's How Agilon Health's ACO Success Supports Growth",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/heres-agilon-healths-aco-success-132800534.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "agilon health (AGL) Stock Looks About Right Given Its Sales Base",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/agilon-health-agl-stock-looks-071626680.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "5 Broker-Favored Stocks to Bet on Amid Market Volatility",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-broker-favored-stocks-bet-114500511.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AIT": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-01-26",
+    "days_to_earnings": 52,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Helios Approves Additional Share Buyback Program, Affirms Dividend Payment",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/helios-approves-additional-share-buyback-124600242.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "buyback",
+          "approves"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "title": "The Zacks Analyst Blog Highlights Tenaris, Applied Industrial, Crane and Powell Industries",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tenaris-065900550.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Constellium Gains From Strong Metal Prices Amid Headwinds",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/constellium-gains-strong-metal-prices-145400452.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "4 Solid Stocks to Buy as Manufacturing Sector Makes Steady Recovery",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/4-solid-stocks-buy-manufacturing-142400488.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "5 Manufacturing Stocks to Buy Amid Strong Industrial Demand",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-manufacturing-stocks-buy-amid-135500869.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Tetra Tech Buys pitt&sherry, Expands Client Base in Australia",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tetra-tech-buys-pitt-sherry-150200633.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Reasons Why You Should Consider Investing in ITT Stock Now",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/reasons-why-consider-investing-itt-133900668.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "3 Dividend Growth Stocks Built Around Businesses That Keep America Running",
+        "source": "MarketBeat",
+        "url": "https://www.marketbeat.com/articles/3-dividend-growth-stocks-built-around-businesses-that-keep-america-running/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "AJG": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 54,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AMN": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-18",
+    "days_to_earnings": 75,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "Dassault Aviation (ENXTPA:AM) Stock Looks Fully Priced For Its Cash Flow Outlook",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dassault-aviation-enxtpa-am-stock-131516043.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "AMN Healthcare Services (AMN) Stock Could Be 49% Overvalued Despite Its AI Translation News",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amn-healthcare-services-amn-stock-071318854.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AVTR": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-10",
+    "days_to_earnings": 67,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-02",
+        "title": "Here's Why You Should Hold Avantor Stock in Your Portfolio for Now",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-hold-avantor-stock-162700356.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Avantor (AVTR) Stock Could Be 49% Undervalued On Cash Flow",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/avantor-avtr-stock-could-49-020855171.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "GMRS vs. AVTR: Which Stock Is the Better Value Option?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gmrs-vs-avtr-stock-better-154003781.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "BHVN": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-03-01",
+    "days_to_earnings": 86,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "Why Is Ultragenyx (RARE) Up 7.1% Since Last Earnings Report?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-ultragenyx-rare-7-1-153019134.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Biohaven Receives $350 Million Following Completion of SK Biopharmaceuticals Licensing Agreement",
+        "source": "InvestorsHub",
+        "url": "https://investorshub.advfn.com/market-news/article/41158/biohaven-receives-350-million-following-completion-of-sk-biopharmaceuticals-licensing-agreement",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Biotech Stocks More Than Doubled The S&P 500’s Gain — Cancer Data And A Potential $350M Payday Lead The Week Ahead",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-cancer-data-potential-350m-payday-lead-week-ahead/cNR42DbR9nz",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "BILL": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-04",
+    "days_to_earnings": 61,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "BILL Expands BILL Travel With New Booking & Spending Control Features",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/small-business/articles/bill-expands-bill-travel-booking-170400625.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-cpsh-outperforming-other-134006978.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "The Zacks Analyst Blog Highlights NVIDIA, BILL, Unity Software, Alphabet and Ubiquiti",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-081500309.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Buy 3 Technology Stocks That Defied November's Market Turmoil",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/buy-3-technology-stocks-defied-112100671.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "BILL Holdings (BILL) Upgraded to Strong Buy: Here's Why",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bill-holdings-bill-upgraded-strong-160002975.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "upgrade"
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Best Momentum Stock to Buy for November 30th",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stock-buy-november-140000897.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "New Strong Buy Stocks for November 30th",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-november-30th-093500485.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "BMI": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 54,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "2 Instruments Stocks Set to Ride on Solid Industry Growth Potential",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/2-instruments-stocks-set-ride-141400385.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Rain Enhancement Lands $1.5 Million Deal for 2 System Units, CEO to Speak at NYSE Next Week",
+        "source": "IPO-Edge.com",
+        "url": "https://finance.yahoo.com/technology/articles/rain-enhancement-lands-1-5-162844697.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "BR": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-02",
+    "days_to_earnings": 59,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "Why Is Broadridge Financial (BR) Down 3.8% Since Last Earnings Report?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-broadridge-financial-br-down-153010049.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "ADP Has Raised Its Dividend 927% in 20 Years. Here’s What $1,000 Invested Then Would Be Worth Today",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/02/adp-has-raised-its-dividend-927-in-20-years-heres-what-1000-invested-then-would-be-worth-today/",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "CHPT": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-03-03",
+    "days_to_earnings": 88,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-05",
+        "title": "ChargePoint: 3 Key Takeaways for Long-Term Investors",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/04/chargepoint-3-key-takeaways-for-long-term-investors/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Why ChargePoint Holdings Stock Popped on Friday",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/04/why-chargepoint-holdings-stock-popped-on-friday/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "ChargePoint Stock Soars 15% After Its First-Ever Positive Adjusted EBITDA",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/04/chargepoint-stock-soars-15-after-its-first-ever-positive-adjusted-ebitda/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "ChargePoint (CHPT) Q3 2027 Earnings Call Transcript",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/chargepoint-chpt-q3-2027-earnings-call-transcript/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Compared to Estimates, ChargePoint (CHPT) Q3 Earnings: A Look at Key Metrics",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-chargepoint-chpt-q3-133001586.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "ChargePoint Holdings Inc (CHPT) (Q3 2027) Earnings Call Highlights: First Positive Adjusted ...",
+        "source": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chargepoint-holdings-inc-chpt-q3-232025051.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "ChargePoint Q3 Earnings Call Highlights",
+        "source": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/transcript-chargepoint-q3-earnings-call-highlights-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "ChargePoint Holdings, Inc. (CHPT) Reports Q3 Loss, Beats Revenue Estimates",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chargepoint-holdings-inc-chpt-reports-214002579.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "beats"
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Can Tesla's Services Business Become a Key Earnings Driver?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/teslas-services-business-become-key-140800209.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "ETSY": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 82,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Can Etsy (ETSY) Turn Its Marketplace Recovery Into Lasting Growth?",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/etsy-etsy-turn-marketplace-recovery-035934030.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "A TikTok Video Brought This Candle Business 2,100 Orders Overnight. Now the Owner Is Panicking",
+        "source": "Benzinga",
+        "url": "https://finance.yahoo.com/small-business/articles/tiktok-video-brought-candle-business-000008784.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Here’s Why Popular Etsy Sellers Are Leaving Right Before the Holiday Rush: ‘It’s Terrifying’",
+        "source": "Entrepreneur",
+        "url": "https://www.entrepreneur.com/business-news/heres-why-popular-etsy-sellers-are-leaving-right-before-the-holiday-rush-its-terrifying",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Etsy vs. Shopify: Which Stock Is a Better Buy for 2027?",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/etsy-vs-shopify-which-stock-is-a-better-buy-for-2027/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Cricut (CRCT) vs. ETSY and HELE: Can a Subscription-Driven Creative Platform Revive Growth?",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cricut-crct-vs-etsy-hele-093803858.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Etsy vs. MercadoLibre: Which Consumer Stock Is a Better Buy for 2027?",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/coverage/better-buy/2026/11/30/etsy-vs-mercadolibre-which-consumer-stock-is-a-better-buy-for-2027/",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "IRM": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-11",
+    "days_to_earnings": 68,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/04/want-2900-in-passive-income-invest-33333-in-each-of-these-3-data-center-reits/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Forget Nvidia: Meet the Landlords Collecting AI’s Rent Checks",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/04/forget-nvidia-meet-the-landlords-collecting-ais-rent-checks/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/03/every-ai-chatbot-answer-starts-in-these-buildings-90000-across-these-3-data-center-stocks-pays-more-than-2500-a-year/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Iron Mountain Partners With Impulse to Drive Kuwait's Digital Shift",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/technology/articles/iron-mountain-partners-impulse-drive-145100454.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "KNSL": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-11",
+    "days_to_earnings": 68,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Why Is Allstate (ALL) Down 1.5% Since Last Earnings Report?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-allstate-down-1-5-153017247.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Why Is Mercury General (MCY) Down 9.8% Since Last Earnings Report?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-mercury-general-mcy-down-153015849.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "If You Invested $1000 in Kinsale Capital Group, Inc. a Decade Ago, This is How Much It'd Be Worth Now",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-kinsale-capital-group-123002213.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "AXS Underperforms Industry, Trades at a Discount: Time to Hold or Buy?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/axs-underperforms-industry-trades-discount-170000026.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "LW": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2026-12-17",
+    "days_to_earnings": 12,
+    "earnings_risk": true,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "AB InBev's Mainstream Beer Sales Rise 2.1%: Is Premiumization Key?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ab-inbevs-mainstream-beer-sales-153500942.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Brown-Forman Q2 Earnings Beat Estimates as Operating Costs Fall",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/brown-forman-q2-earnings-beat-153500101.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Can Hershey's BUILT Acquisition Fuel Growth in Protein Snacking?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hersheys-built-acquisition-fuel-growth-115500787.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "acquisition"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Hormel Foods Q4 Earnings Miss Amid Retail Weakness, Sales Fall",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-q4-earnings-miss-150300884.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Can Pilgrim's Pride Turn Just BARE Into a New Growth Engine?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pilgrims-pride-turn-just-bare-163200444.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Are Consumer Staples Stocks Lagging  Lamb Weston (LW) This Year?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/consumer-staples-stocks-lagging-lamb-134003361.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Can Conagra's Business Restructuring Drive Profitable Growth?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/conagras-business-restructuring-drive-profitable-124300903.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Can Hershey Regain Volume Momentum as Pricing Normalizes?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hershey-regain-volume-momentum-pricing-130900068.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-29",
+        "title": "3 Overlooked Dividend Stocks Behind America’s Restaurants and Grocery Stores",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/11/29/3-overlooked-dividend-stocks-behind-americas-restaurants-and-grocery-stores/",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "MAGN": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-04",
+    "days_to_earnings": 61,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "MTDR": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-23",
+    "days_to_earnings": 80,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "10 Stocks that Insiders Are Buying Right Now",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-insiders-buying-now-193616996.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Matador (MTDR) Up 0.2% Since Last Earnings Report: Can It Continue?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/matador-mtdr-0-2-since-153016091.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "5 Dividend Stocks With High Insider Buying",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-high-insider-010635109.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "insider buy"
+        ]
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "NOMD": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 82,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "NPK": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-19",
+    "days_to_earnings": 76,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "National Presto Industries (NPK) Stock Looks Fairly Valued On Cash Flow",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/national-presto-industries-npk-stock-101306183.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Nampak Ltd (JSE:NPK) (Q4 2026) Earnings Call Highlights: First Dividend in 11 Years as Angola ...",
+        "source": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nampak-ltd-jse-npk-q4-102021769.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "OXY": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-17",
+    "days_to_earnings": 74,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oxy-dtm-better-value-stock-154002094.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Are Investors Undervaluing Occidental Petroleum (OXY) Right Now?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-occidental-petroleum-oxy-134003059.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Warren Buffett’s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/03/warren-buffetts-investing-legacy-lives-on-in-these-4-energy-and-materials-dividend-stocks/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Occidental Is the Real Loser as Greg Abel Unwinds Buffett’s Positions at Berkshire",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/occidental-is-the-real-loser-as-greg-abel-unwinds-buffetts-positions-at-berkshire?ref=yahoofinance&tlnk=yf-261203-f46hc6v4",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Even Warren Buffett Missed: A Look at Berkshire’s Best and Worst Bets",
+        "source": "Barrons.com",
+        "url": "https://www.barrons.com/articles/warren-buffett-berkshire-hathaway-stock-acquisitions-b3e31e65?siteid=yhoof2&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Warren Buffett Dies at 96. Greg Abel Is Already Preparing to Exit Kraft Heinz",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/warren-buffett-dies-at-96-greg-abel-is-already-preparing-to-exit-kraft-heinz?ref=yahoofinance&tlnk=yf-261202-h94frmvr",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
+        "source": "Trefis",
+        "url": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Warren Buffett Dies At 96 After Building Berkshire Into A $1.2 Trillion Giant: Wall Street, Retail Pays Tribute To Oracle Of Omaha",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-dies-at-96-after-building-berkshire-into-a-1-2-trillion-giant-wall-street-retail-pays-tribute-to-oracle-of-omaha/cNP6ACtR9YB",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-11-30",
+        "title": "DVN vs. OXY: Which Oil Stock Offers Stronger Growth Prospects Now?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/dvn-vs-oxy-oil-stock-124400563.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "PR": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-24",
+    "days_to_earnings": 81,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Permian Resources (PR) Up 2.3% Since Last Earnings Report: Can It Continue?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/permian-resources-pr-2-3-153016229.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Williams Expands Power Business With 2.5-Gigawatt Texas Project",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/williams-expands-power-business-2-110100203.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Vistra & Diamondback Partner on $2.3B Texas AI Power Project",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-2-3b-171500913.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "OVV Stock Soars 88.4% YTD: Should Investors Buy or Move On?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ovv-stock-soars-88-4-160700204.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Wall Street Analysts Predict a 26.3% Upside in Permian Resources (PR): Here's  What You Should Know",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-26-135502115.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Shell Boosts Gulf Oil Recovery With Vito Waterflood Project",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/shell-boosts-gulf-oil-recovery-134600639.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Saipem-Subsea7 Merger Gains Momentum With Australian Approval",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/saipem-subsea7-merger-gains-momentum-134400337.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "approval"
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/petrobras-eyes-logistics-expansion-tap-141600884.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Targa's $13.3B Kinetik Buyout to Boost Permian Growth Prospects",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/targas-13-3b-kinetik-buyout-141400819.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Can APA's Permian Efficiency Gains Fuel Stronger Cash Flows?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/energy/articles/apas-permian-efficiency-gains-fuel-123300823.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "QGEN": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-03",
+    "days_to_earnings": 60,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "Why Is Qiagen (QGEN) Down 3.3% Since Last Earnings Report?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-qiagen-qgen-down-3-153011332.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "RELX": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-11",
+    "days_to_earnings": 68,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "RLI": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-01-20",
+    "days_to_earnings": 46,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "RNG": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-18",
+    "days_to_earnings": 75,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "SFL": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-10",
+    "days_to_earnings": 67,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "SG": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 82,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "Can Franchise Governance Reforms Lift McDonald's Sales in France?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/franchise-governance-reforms-lift-mcdonalds-134200803.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Sweetgreen Has Doubled This Year. Could the Fast-Casual Stock Do It Again in 2027?",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/02/sweetgreen-has-doubled-this-year-could-the-fast-casual-stock-do-it-again-in-2027/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Sweetgreen (SG) Stock Looks Rich After Shareholder Investigation News",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sweetgreen-sg-stock-looks-rich-090836943.html",
+        "neg_hits": [
+          "investigation"
+        ],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Is Marks and Spencer Group (MAKSY) Stock Outpacing Its Retail-Wholesale Peers This Year?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marks-spencer-group-maksy-stock-134002379.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": true,
+    "keyword_positive": false
+  },
+  "SHG": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-04",
+    "days_to_earnings": 61,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-03",
+        "title": "5 Low Price-to-Book Stocks to Buy This December",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-low-price-book-stocks-115500049.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "TFX": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 82,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "XYZ": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-03-01",
+    "days_to_earnings": 86,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-04",
+        "title": "America's Greatest Opportunities: How Block Hit Multiple Buy Points In Its Groundbreaking Run",
+        "source": "Investor's Business Daily",
+        "url": "https://www.investors.com/research/americas-greatest-opportunities-block-xyz-stock-buy-points-breakout/?src=A00220&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "AI-related job cuts resurge in November",
+        "source": "CFO Dive",
+        "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/03/paypal-stock-is-down-81-from-its-record-time-to-buy-the-dip/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "SEZL Scales Cash Advances: Can SezzleCash Drive Cross-Selling?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sezl-scales-cash-advances-sezzlecash-165600685.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-vs-block-fintech-stock-164400131.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Intuit Stock Down 58% Year to Date: Is it a Bargain Buy or Value Trap?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-stock-down-58-date-163600932.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Block (XYZ) Down 8.9% Since Last Earnings Report: Can It Rebound?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/block-xyz-down-8-9-153023040.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Cathie Wood, Dan Loeb and Another Famous Investor Own Block. Here’s Who Bought Recently",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/block-stock-cathie-wood-dan-loeb-13f-buying?ref=yahoofinance&tlnk=yf-261203-85gg23q3",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Inside Block’s $1.6B legal spending",
+        "source": "Payments Dive",
+        "url": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+        "source": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  }
+}
