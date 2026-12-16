@@ -1,0 +1,857 @@
+{
+  "AGL": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 71,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-14",
+        "title": "Here's How AGL's Tech and Clinical Initiatives Aid Medical Economics",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/heres-agls-tech-clinical-initiatives-145100388.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AHR": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 71,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-09",
+        "title": "American Healthcare REIT (AHR) Stock Fair Value Edges Higher After Analyst Target Increases",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/healthcare/articles/american-healthcare-reit-ahr-stock-110729602.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AJG": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 43,
+    "earnings_risk": true,
+    "news": [
+      {
+        "date": "2026-12-14",
+        "title": "Gallagher Expands UK Brokerage Business With Robins Row Acquisition",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gallagher-expands-uk-brokerage-business-164400928.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "acquisition"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Target downgraded, Five Below upgraded: Wall Street's top analyst calls",
+        "source": "The Fly",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-downgraded-five-below-upgraded-133947861.html",
+        "neg_hits": [
+          "downgrade"
+        ],
+        "pos_hits": [
+          "upgrade"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "The AI Selloff Has Turned Booking and Other Growth Stocks Into Bargains",
+        "source": "Barrons.com",
+        "url": "https://www.barrons.com/articles/growth-stocks-ai-selloff-7ae47e94?siteid=yhoof2&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": true,
+    "keyword_positive": true
+  },
+  "ATR": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-04",
+    "days_to_earnings": 50,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AVTR": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-10",
+    "days_to_earnings": 56,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-11",
+        "title": "Solid Results and Raised Guidance Lifted Avantor (AVTR) in Q3",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/solid-results-raised-guidance-lifted-145641185.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Do Options Traders Know Something About Avantor Stock We Don't?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/options/articles/options-traders-know-something-avantor-142300650.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "AXTA": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-09",
+    "days_to_earnings": 55,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "BCO": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-24",
+    "days_to_earnings": 70,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-14",
+        "title": "Boeing shares down as 777X engine seal fix fails testing",
+        "source": "Proactive",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103504/boeing-shares-down-as-777x-engine-seal-fix-fails-testing-1103504.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "BHC": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-17",
+    "days_to_earnings": 63,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Bausch Health Companies Reiterates Offer to Acquire Vanda Pharmaceuticals",
+        "source": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bausch-health-companies-reiterates-offer-135510842.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "acquire"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Market Chatter: Bausch Health Explores Sale of European Drug Portfolio for Up to $1.5 Billion",
+        "source": "MT Newswires",
+        "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-bausch-health-explores-113149614.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "BHC's Acquisition Proposal Gets Rejected by Vanda, Shares Down 7.7%",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/bhcs-acquisition-proposal-gets-rejected-181100162.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "acquisition"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Vanda Pharmaceuticals Rejects Bausch’s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug",
+        "source": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/vanda-pharmaceuticals-rejects-bausch-s-buyout-deal-ahead-of-fda-decision-on-skin-disease-drug/cN5N7kMR9xC",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?siteid=yhoof2&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach",
+        "source": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/vanda-pharmaceuticals-stock-jumps-40-130910359.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "BR": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-02",
+    "days_to_earnings": 48,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-12",
+        "title": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/how-many-shares-of-broadridge-financial-solutions-or-ibm-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261211-8p49mjq5",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Shares. What That Actually Means for BR Stock.",
+        "source": "Barchart",
+        "url": "https://www.barchart.com/story/news/9246619/broadridge-just-became-the-first-s-p-500-company-to-tokenize-its-shares-what-that-actually-means-for-br-stock",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Should You Hold or Fold Broadridge After a 36% 6-Month Rally?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hold-fold-broadridge-36-6-151100595.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Does Raised Growth Outlook Change The Bull Case For Broadridge Financial Solutions (BR)?",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/does-raised-growth-outlook-change-160951969.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal",
+        "source": "CryptoProwl",
+        "url": "https://www.cryptoprowl.com/releases/nyse-moves-closer-to-tokenized-stock-trading-with-clear-street-deal-8335",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Broadridge (BR) Stock May Be 50% Undervalued After Onchain Push",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-br-stock-may-50-151438252.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Broadridge Financial Solutions (BR) Has The Market Asking A Bigger Question",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-market-141112756.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/09/broadridge-just-became-the-first-sp-500-company-to-tokenize-its-own-stock/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Quantum Computing Inc. (QUBT) Down 12.9% Since Last Earnings Report: Can It Rebound?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-inc-qubt-down-153013047.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "What Sent Broadridge Stock Higher?",
+        "source": "Trefis",
+        "url": "https://www.trefis.com/stock/br/articles/632556/what-sent-broadridge-stock-higher/2026-12-09",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "CACI": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-01-20",
+    "days_to_earnings": 35,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-11",
+        "title": "Why CACI Stock And Defense Tech Contractors Merit A Closer Look",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-caci-stock-defense-tech-171424107.html",
+        "neg_hits": [],
+        "pos_hits": [
+          "contract"
+        ]
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": true
+  },
+  "CPA": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-10",
+    "days_to_earnings": 56,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-14",
+        "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
+        "source": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/copa-holdings-airline-stocks-delta-united-southwest-jet-blue-oil-prices/?src=A00220&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Taco Bell Parent Recovers From Crisis As These 2 Airlines Top Buy Points",
+        "source": "Investor's Business Daily",
+        "url": "https://www.investors.com/stock-lists/new-highs/taco-bell-yum-brands-airline-stocks-frontier-copa-airlines/?src=A00220&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Copa Holdings' November 2026 Traffic Improves Year Over Year",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/copa-holdings-november-2026-traffic-170200274.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "DIS": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-01",
+    "days_to_earnings": 47,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505600.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street",
+        "source": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/disney-stock-breakout-sp-500/?src=A00220&yptr=yahoo",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "JPMorgan Says Comcast Investors Miss the Bigger Story",
+        "source": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-comcast-investors-miss-194413823.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195",
+        "source": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Disney trades in line with the S&P 500, but BofA sees room for more",
+        "source": "Proactive",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Is Walt Disney (DIS) Cheap On Its New Partnerships Push?",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-cheap-partnerships-180834891.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Dear Disney Stock Fans, Mark Your Calendars for December 18",
+        "source": "Barchart",
+        "url": "https://www.barchart.com/story/news/9295363/dear-disney-stock-fans-mark-your-calendars-for-december-18",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Update: BofA Securities Adjusts Price Target on Walt Disney to $195 From $135, Maintains Buy Rating",
+        "source": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-170313882.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Netflix “Makes Triple the Amount in Profit” Disney Makes From Streaming, per Josh Brown. Can Disney Close the Gap?",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/netflix-makes-triple-the-amount-in-profit-disney-makes-from-streaming-per-josh-brown-can-disney-close-the-gap?ref=yahoofinance&tlnk=yf-261215-g2p3ch39",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "DXC": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 43,
+    "earnings_risk": true,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "KNSL": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-11",
+    "days_to_earnings": 57,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "LH": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-23",
+    "days_to_earnings": 69,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Is Labcorp Stock Worth Keeping in Your Portfolio Now?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/labcorp-stock-worth-keeping-portfolio-133100181.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Labcorp (LH) Stock Still Looks Cheap As Its 75% Run Continues",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/labcorp-lh-stock-still-looks-182159671.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Labcorp Holdings (LH) Just Moved, What Is Driving Attention Now?",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/labcorp-holdings-lh-just-moved-151626114.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "How Prenatal Testing Deal At Labcorp Holdings (LH) Has Changed Its Investment Story",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/healthcare/articles/prenatal-testing-deal-labcorp-holdings-141151897.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/labcorp-stock-hits-fresh-52-150200171.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "NOMD": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 71,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Archer Daniels' Innovation and Cost Discipline Aid Growth Prospects",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/archer-daniels-innovation-cost-discipline-180300832.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "NYT": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-03",
+    "days_to_earnings": 49,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Alphabet Stocks Edge Higher After New York Times Expands Google AI Licensing Deal",
+        "source": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-higher-york-170739150.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit",
+        "source": "Benzinga",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-launches-perigon-capital-143006009.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-14",
+        "title": "The Trumps Are Going Nuclear",
+        "source": "Moby",
+        "url": "https://app.moby.co/home/news/news-the-trumps-are-going-nuclear?utm_source=yahoo_finance&utm_medium=rss",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Warren Buffett’s Youngest Son Says ‘You Can’t Pull a U-Haul Behind a Hearse’ as He and His Siblings Hand Nearly All of Dad’s Fortune Back to Society",
+        "source": "Benzinga",
+        "url": "https://finance.yahoo.com/small-business/articles/warren-buffett-youngest-son-says-114508408.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "SpaceX Stock Rallied Into Its Lockup Expiration, Just Like It Did in August",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/09/spacex-stock-rallied-into-its-lockup-expiration-just-like-it-did-in-august/",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "QGEN": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-03",
+    "days_to_earnings": 49,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-12",
+        "title": "Does ITC Case Withdrawal Change The Bull Case For Castle Biosciences Stock?",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/healthcare/articles/does-itc-case-withdrawal-change-071014835.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "RELX": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-11",
+    "days_to_earnings": 57,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "RHI": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 43,
+    "earnings_risk": true,
+    "news": [
+      {
+        "date": "2026-12-11",
+        "title": "H 1B Visa Changes Could Lift Robert Half Stock And US Tech Staffing Shares",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/h-1b-visa-changes-could-131320367.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "SAM": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-24",
+    "days_to_earnings": 70,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Are Consumer Staples Stocks Lagging  e.l.f. Beauty (ELF) This Year?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/consumer-staples-stocks-lagging-e-144044572.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "SPOT": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-09",
+    "days_to_earnings": 55,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+        "source": "TechCrunch",
+        "url": "https://finance.yahoo.com/media-advertising/articles/spotify-expands-audiobook-offerings-30-185514708.html",
+        "neg_hits": [
+          "offering"
+        ],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "BL vs. SPOT: Which Stock Is the Better Value Option?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bl-vs-spot-stock-better-154006818.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Here’s What Drives Spotify Technology’s (SPOT) Relative Gains",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/drives-spotify-technology-spot-relative-144322567.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Top 5 Non-AI Stocks to Buy and Hold for Next 5 Years",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-non-ai-stocks-014224520.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Morgan Stanley Raises Its Spotify Target to $750. Is It Still Too Low?",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-spotify-target-to-750-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261212-4r53j4fw",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Spotify Cuts 5% of Staff as Its Co-CEOs Face the Industry’s “Biggest Shift Since Piracy.” Margins Should Benefit",
+        "source": "TIKR",
+        "url": "https://www.tikr.com/blog/spotify-cuts-5-of-staff-as-its-co-ceos-face-the-industrys-biggest-shift-since-piracy-margins-should-benefit?ref=yahoofinance&tlnk=yf-261212-7ph86vqx",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-12",
+        "title": "3 Founder Led Stocks With Earnings Growth Up To 38%",
+        "source": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-011234788.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Netflix Subscribers Stuck Around After Its Latest Price Hike. Is the Stock Finally a Buy?",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/11/netflix-subscribers-stuck-around-after-its-latest-price-hike-is-the-stock-finally-a-buy/",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Layoffs Alert: How to Play SPOT Stock as Spotify Cuts Hundreds of Jobs",
+        "source": "Barchart",
+        "url": "https://www.barchart.com/story/news/9231805/layoffs-alert-how-to-play-spot-stock-as-spotify-cuts-hundreds-of-jobs",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Spotify is laying off 5% of its staff, and another 250 jobs could go in 2027 as its co-CEOs confront the industry’s ‘biggest shift since piracy’",
+        "source": "Fortune",
+        "url": "https://finance.yahoo.com/media-advertising/articles/spotify-laying-off-5-staff-175654024.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": true,
+    "keyword_positive": false
+  },
+  "TAC": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 71,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-10",
+        "title": "BMO cuts Alberta power forecast, keeps bullish targets on TransAlta, Capital Power",
+        "source": "Investing.com",
+        "url": "https://finance.yahoo.com/energy/articles/bmo-cuts-alberta-power-forecast-233032242.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "TAL": {
+    "horizons": [
+      "short"
+    ],
+    "next_earnings": "2027-01-28",
+    "days_to_earnings": 43,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "TDOC": {
+    "horizons": [
+      "long"
+    ],
+    "next_earnings": "2027-02-24",
+    "days_to_earnings": 70,
+    "earnings_risk": false,
+    "news": [
+      {
+        "date": "2026-12-15",
+        "title": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/hinge-health-builds-ai-powered-160200370.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/hinge-healths-strong-q3-performance-162800046.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Hinge Health Stock Surges 159% YTD: Is It the Right Time to Buy?",
+        "source": "Zacks",
+        "url": "https://finance.yahoo.com/healthcare/articles/hinge-health-stock-surges-159-145900090.html",
+        "neg_hits": [],
+        "pos_hits": []
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Teladoc Health (TDOC) Is Trading at Just 1x Gross Profit: Could Its Two-Part Turnaround Unlock New Growth?",
+        "source": "Insider Monkey",
+        "url": "https://finance.yahoo.com/healthcare/articles/teladoc-health-tdoc-trading-just-142811380.html",
+        "neg_hits": [],
+        "pos_hits": []
+      }
+    ],
+    "keyword_negative": false,
+    "keyword_positive": false
+  },
+  "TFX": {
+    "horizons": [
+      "medium"
+    ],
+    "next_earnings": "2027-02-25",
+    "days_to_earnings": 71,
+    "earnings_risk": false,
+    "news": [],
+    "keyword_negative": false,
+    "keyword_positive": false
+  }
+}
