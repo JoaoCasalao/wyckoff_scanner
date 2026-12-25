@@ -1,0 +1,31 @@
+horizon,setup,price,entry,stop,tp1,tp2,risk_pct,rr,score,note,ticker
+short,SOS + LPS,80.1,80.32,74.78,99.7,119.68,6.89,3.5,86.4,Range 59.74-79.72 · vol up/down 1.33 · RS20 +16.9%,LOAR
+short,SOS + LPS,80.6,77.86,72.77,94.02,110.85,6.53,3.18,84.24,Range 60.34-77.18 · vol up/down 1.23 · RS20 +20.5%,RAL
+short,SOS + LPS,134.65,132.74,127.58,163.47,194.94,3.89,5.96,78.63,Range 100.53-132.00 · vol up/down 1.07 · RS20 +7.9%,HAE
+short,SOS + LPS,15.88,15.52,14.82,18.54,21.66,4.55,4.28,72.93,Range 12.30-15.42 · vol up/down 0.82 · RS20 +4.8%,CHCT
+short,SOS + LPS,160.29,154.6,145.63,183.16,213.0,5.8,3.18,72.16,Range 123.48-153.32 · vol up/down 1.00 · RS20 +5.2%,CPA
+short,SOS + LPS,198.3,197.69,189.12,238.19,279.88,4.34,4.72,71.61,Range 154.81-196.50 · vol up/down 0.88 · RS20 +2.8%,BR
+short,SOS + LPS,124.64,121.59,115.49,136.8,152.88,5.02,2.49,70.05,Range 104.64-120.72 · vol up/down 1.20 · RS20 +3.8%,FSS
+short,SOS + LPS,20.34,20.44,19.54,23.82,27.3,4.39,3.77,70.03,Range 16.86-20.34 · vol up/down 1.02 · RS20 +0.7%,MICC
+short,Spring + teste,68.99,68.99,65.35,81.63,95.45,5.28,3.47,67.5,Range 67.81-81.63 · vol up/down 1.50 · RS20 -5.5%,SLF
+short,Spring + teste,67.8,67.8,61.3,79.7,97.07,9.59,1.83,66.84,Range 62.33-79.70 · vol up/down 1.27 · RS20 +2.3%,SU
+medium,Fim acumulação (Fase D),12.01,12.01,10.64,15.35,18.94,11.43,2.43,80.84,Base 9.55-12.45 · queda prévia 50% · vol up/down 1.88,NOMD
+medium,Fim acumulação (Fase D),621.6,621.6,524.02,876.28,1095.07,15.7,2.61,77.99,Base 438.70-657.49 · queda prévia 44% · vol up/down 1.75,SPOT
+medium,Fim acumulação (Fase D),42.88,42.88,35.79,57.35,70.99,16.53,2.04,77.03,Base 30.05-43.70 · queda prévia 45% · vol up/down 2.42,RELX
+medium,Fim acumulação (Fase D),407.71,407.71,343.48,543.82,668.64,15.75,2.12,76.96,Base 294.18-419.00 · queda prévia 44% · vol up/down 1.99,KNSL
+medium,Fim acumulação (Fase D),26.56,26.56,23.21,37.98,47.31,12.6,3.41,75.32,Base 19.32-28.65 · queda prévia 36% · vol up/down 1.86,SONY
+medium,Fim acumulação (Fase D),286.67,286.67,243.48,387.41,477.61,15.07,2.33,74.81,Base 207.03-297.22 · queda prévia 40% · vol up/down 1.75,AJG
+medium,Fim acumulação (Fase D),48.82,48.82,42.89,66.07,81.18,12.14,2.91,74.72,Base 35.87-50.97 · queda prévia 37% · vol up/down 2.38,QGEN
+medium,Fim acumulação (Fase D),9.1,9.1,8.17,12.02,14.38,10.22,3.14,74.67,Base 7.31-9.67 · queda prévia 46% · vol up/down 1.75,YMM
+medium,Fim acumulação (Fase D),164.58,164.58,139.57,223.55,276.3,15.2,2.36,73.88,Base 118.05-170.80 · queda prévia 38% · vol up/down 2.22,TFX
+medium,Fim acumulação (Fase D),91.03,91.03,76.59,121.03,148.87,15.87,2.08,72.33,Base 65.35-93.19 · queda prévia 42% · vol up/down 1.67,STN
+long,Acumulação longa,16.68,16.68,10.84,370.66,579.34,35.0,60.63,69.24,Queda 99% do máx. · 57 sem. sem novo mínimo · vol up/down 1.62,BNED
+long,Acumulação longa,14.1,14.1,9.17,24.87,34.94,35.0,2.18,68.1,Queda 83% do máx. · 39 sem. sem novo mínimo · vol up/down 1.57,AVTR
+long,Acumulação longa,61.71,61.71,40.11,146.79,212.79,35.0,3.94,65.02,Queda 88% do máx. · 27 sem. sem novo mínimo · vol up/down 1.50,BILL
+long,Acumulação longa,104.07,104.07,67.65,205.76,285.97,35.0,2.79,62.26,Queda 81% do máx. · 38 sem. sem novo mínimo · vol up/down 1.40,EL
+long,Acumulação longa,74.37,74.37,48.34,138.49,192.54,35.0,2.46,57.63,Queda 81% do máx. · 44 sem. sem novo mínimo · vol up/down 1.62,ETSY
+long,Acumulação longa,12.28,12.28,7.98,24.8,36.43,35.0,2.91,56.67,Queda 90% do máx. · 38 sem. sem novo mínimo · vol up/down 1.23,SG
+long,Acumulação longa,92.54,92.54,60.15,371.74,580.1,35.0,8.62,51.09,Queda 99% do máx. · 38 sem. sem novo mínimo · vol up/down 1.75,AGL
+long,Acumulação longa,7.51,7.51,4.88,13.93,20.95,35.0,2.44,50.19,Queda 94% do máx. · 45 sem. sem novo mínimo · vol up/down 1.09,ZIP
+long,Acumulação longa,13.65,13.65,8.87,20.89,28.41,35.0,1.51,50.05,Queda 77% do máx. · 40 sem. sem novo mínimo · vol up/down 1.19,CLF
+long,Acumulação longa,8.7,8.7,5.65,16.34,23.21,35.0,2.51,50.02,Queda 85% do máx. · 22 sem. sem novo mínimo · vol up/down 1.18,BHC
